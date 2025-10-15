@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\joe_n\\source\\repos\\Procedure\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B294BB3-72E0-49D9-BC6C-9804E24582EA}|Procedure\\Procedure.vbproj|c:\\users\\joe_n\\source\\repos\\procedure\\procedure\\nuovotso.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5B294BB3-72E0-49D9-BC6C-9804E24582EA}|Procedure\\Procedure.vbproj|solutionrelative:procedure\\nuovotso.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B294BB3-72E0-49D9-BC6C-9804E24582EA}|Procedure\\Procedure.vbproj|C:\\Users\\joe_n\\source\\repos\\Procedure\\procedure\\nuovotso.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5B294BB3-72E0-49D9-BC6C-9804E24582EA}|Procedure\\Procedure.vbproj|solutionrelative:procedure\\nuovotso.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B294BB3-72E0-49D9-BC6C-9804E24582EA}|Procedure\\Procedure.vbproj|C:\\Users\\joe_n\\source\\repos\\Procedure\\procedure\\editattach.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5B294BB3-72E0-49D9-BC6C-9804E24582EA}|Procedure\\Procedure.vbproj|solutionrelative:procedure\\editattach.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B294BB3-72E0-49D9-BC6C-9804E24582EA}|Procedure\\Procedure.vbproj|C:\\Users\\joe_n\\source\\repos\\Procedure\\procedure\\editattach.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5B294BB3-72E0-49D9-BC6C-9804E24582EA}|Procedure\\Procedure.vbproj|solutionrelative:procedure\\editattach.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B294BB3-72E0-49D9-BC6C-9804E24582EA}|Procedure\\Procedure.vbproj|C:\\Users\\joe_n\\source\\repos\\Procedure\\procedure\\main.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5B294BB3-72E0-49D9-BC6C-9804E24582EA}|Procedure\\Procedure.vbproj|solutionrelative:procedure\\main.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B294BB3-72E0-49D9-BC6C-9804E24582EA}|Procedure\\Procedure.vbproj|C:\\Users\\joe_n\\source\\repos\\Procedure\\procedure\\main.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5B294BB3-72E0-49D9-BC6C-9804E24582EA}|Procedure\\Procedure.vbproj|solutionrelative:procedure\\main.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B294BB3-72E0-49D9-BC6C-9804E24582EA}|Procedure\\Procedure.vbproj|C:\\Users\\joe_n\\source\\repos\\Procedure\\procedure\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5B294BB3-72E0-49D9-BC6C-9804E24582EA}|Procedure\\Procedure.vbproj|solutionrelative:procedure\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B294BB3-72E0-49D9-BC6C-9804E24582EA}|Procedure\\Procedure.vbproj|C:\\Users\\joe_n\\source\\repos\\Procedure\\procedure\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5B294BB3-72E0-49D9-BC6C-9804E24582EA}|Procedure\\Procedure.vbproj|solutionrelative:procedure\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NuovoTSO.vb [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\joe_n\\source\\repos\\Procedure\\Procedure\\NuovoTSO.vb",
+              "RelativeDocumentMoniker": "Procedure\\NuovoTSO.vb",
+              "ToolTip": "C:\\Users\\joe_n\\source\\repos\\Procedure\\Procedure\\NuovoTSO.vb [Progettazione]",
+              "RelativeToolTip": "Procedure\\NuovoTSO.vb [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-11-09T08:10:43.844Z",
+              "IsPinned": true,
+              "EditorCaption": " [Progettazione]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EditAttach.vb",
+              "DocumentMoniker": "C:\\Users\\joe_n\\source\\repos\\Procedure\\Procedure\\EditAttach.vb",
+              "RelativeDocumentMoniker": "Procedure\\EditAttach.vb",
+              "ToolTip": "C:\\Users\\joe_n\\source\\repos\\Procedure\\Procedure\\EditAttach.vb",
+              "RelativeToolTip": "Procedure\\EditAttach.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-07T09:22:30.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Main.vb",
+              "DocumentMoniker": "C:\\Users\\joe_n\\source\\repos\\Procedure\\Procedure\\Main.vb",
+              "RelativeDocumentMoniker": "Procedure\\Main.vb",
+              "ToolTip": "C:\\Users\\joe_n\\source\\repos\\Procedure\\Procedure\\Main.vb",
+              "RelativeToolTip": "Procedure\\Main.vb",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAewPAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-01-19T17:47:28.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Main.vb [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\joe_n\\source\\repos\\Procedure\\Procedure\\Main.vb",
+              "RelativeDocumentMoniker": "Procedure\\Main.vb",
+              "ToolTip": "C:\\Users\\joe_n\\source\\repos\\Procedure\\Procedure\\Main.vb [Progettazione]",
+              "RelativeToolTip": "Procedure\\Main.vb [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-01-19T17:47:19.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditAttach.vb [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\joe_n\\source\\repos\\Procedure\\Procedure\\EditAttach.vb",
+              "RelativeDocumentMoniker": "Procedure\\EditAttach.vb",
+              "ToolTip": "C:\\Users\\joe_n\\source\\repos\\Procedure\\Procedure\\EditAttach.vb [Progettazione]",
+              "RelativeToolTip": "Procedure\\EditAttach.vb [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-01-19T17:47:13.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NuovoTSO.vb",
+              "DocumentMoniker": "C:\\Users\\joe_n\\source\\repos\\Procedure\\Procedure\\NuovoTSO.vb",
+              "RelativeDocumentMoniker": "Procedure\\NuovoTSO.vb",
+              "ToolTip": "C:\\Users\\joe_n\\source\\repos\\Procedure\\Procedure\\NuovoTSO.vb",
+              "RelativeToolTip": "Procedure\\NuovoTSO.vb",
+              "ViewState": "AgIAAN0FAAAAAAAAAAAewOAFAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-01-19T08:59:02.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\joe_n\\source\\repos\\Procedure\\Procedure\\Form1.vb",
+              "RelativeDocumentMoniker": "Procedure\\Form1.vb",
+              "ToolTip": "C:\\Users\\joe_n\\source\\repos\\Procedure\\Procedure\\Form1.vb",
+              "RelativeToolTip": "Procedure\\Form1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-01-08T11:09:50.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.vb [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\joe_n\\source\\repos\\Procedure\\Procedure\\Form1.vb",
+              "RelativeDocumentMoniker": "Procedure\\Form1.vb",
+              "ToolTip": "C:\\Users\\joe_n\\source\\repos\\Procedure\\Procedure\\Form1.vb [Progettazione]",
+              "RelativeToolTip": "Procedure\\Form1.vb [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-01-08T11:06:08.481Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
